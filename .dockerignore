@@ -1,0 +1,12 @@
+.git
+.gitignore
+.venv
+__pycache__
+README.md
+briefs
+agents
+result
+screenshots
+Dockerfile
+docker-compose.yml
+.dockerignore

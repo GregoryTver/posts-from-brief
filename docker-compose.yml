@@ -1,0 +1,7 @@
+services:
+  posts-from-brief:
+    build: .
+    container_name: posts-from-brief
+    ports:
+      - "8108:80"
+    restart: unless-stopped
